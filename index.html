@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>ROBIN HOOD</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Montserrat:wght@300;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg-dark:#0b0b0b;      /* новый сплошной фон */
+    --neon-cyan:#14e0e6;
+    --menu-green:#00e03c;
+    --muted-white:#dcdcdc;
+  }
+
+  html,body{
+    height:100%;
+    margin:0;
+    font-family:"Montserrat",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;
+    background:var(--bg-dark);   /* сплошной тёмный фон */
+    color:#fff;
+  }
+
+  .container{
+    min-height:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:space-between;
+    padding:36px 20px;
+    box-sizing:border-box;
+  }
+
+  .brand{
+    text-align:center;
+    margin-top:6px;
+  }
+  .brand .title{
+    font-family:"Cinzel",serif;
+    font-weight:900;
+    letter-spacing:18px;
+    font-size:72px;
+    color:var(--neon-cyan);
+    margin:0;
+    line-height:0.9;
+    text-shadow:
+      0 0 6px rgba(20,224,230,0.45),
+      0 6px 20px rgba(0,0,0,0.6);
+  }
+  .brand .subtitle{
+    display:block;
+    margin-top:6px;
+    font-family:"Montserrat",sans-serif;
+    font-weight:600;
+    letter-spacing:10px;
+    font-size:18px;
+    color:rgba(20,224,230,0.85);
+    text-shadow:0 0 6px rgba(20,224,230,0.25);
+  }
+
+  .menu{
+    width:100%;
+    max-width:560px;
+    text-align:center;
+    margin-top:36px;
+    flex:1;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+
+  .menu-inner{width:100%;}
+  .menu-list{
+    list-style:none;
+    padding:0;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+    gap:18px;
+  }
+  .menu-list a{
+    display:block;
+    text-decoration:none;
+    font-weight:700;
+    font-size:28px;
+    color:var(--menu-green);
+    letter-spacing:3px;
+    text-transform:uppercase;
+    padding:6px 12px;
+    transition:transform .12s ease,text-shadow .12s ease;
+  }
+  .menu-list a:hover{
+    transform:translateY(-4px);
+    text-shadow:0 0 12px rgba(0,224,60,0.25);
+  }
+
+  .spacer-large{height:12px;}
+  .spacer-xl{height:28px;}
+
+  .footer{
+    width:100%;
+    max-width:560px;
+    text-align:center;
+    margin-bottom:8px;
+    color:var(--muted-white);
+    opacity:0.95;
+    padding:18px 12px;
+  }
+  .footer .creator{
+    font-family:"Montserrat",sans-serif;
+    font-weight:600;
+    font-size:14px;
+  }
+  .footer .copyright{
+    font-weight:700;
+    margin-top:6px;
+    font-size:16px;
+  }
+
+  @media (max-width:420px){
+    .brand .title{font-size:56px;letter-spacing:12px;}
+    .menu-list a{font-size:20px;letter-spacing:2px;}
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header class="brand">
+      <h1 class="title">ROBIN HOOD</h1>
+      <div class="subtitle">HACKER ACTIONS</div>
+    </header>
+
+    <main class="menu">
+      <div class="menu-inner">
+        <ul class="menu-list">
+          <li class="spacer-large"></li>
+          <li><a href="https://robin0560.github.io/robinhoodip.github.io/">ИЗМЕНИТЬ  IP-АДРЕС</a></li>
+          <li><a href="https://robin0560.github.io/virtuzc.github.io/">ВИРТ.КАРТЫ - UZCARD</a></li>
+          <li><a href="https://robin0560.github.io/virthuc.github.io/">ВИРТ.КАРТЫ - HUMO</a></li>
+          <li><a href="https://robin0560.github.io/virtvis.github.io/">ВИРТ.КАРТЫ - VISA</a></li>
+          <li><a href="https://robin0560.github.io/virtmas.github.io/">ВИРТ.КАРТЫ - MASTERCARD</a></li>
+          <li><a href="https://robin0560.github.io/virtato.github.io/">ВИРТ.КАРТЫ - ATTO</a></li>
+          <li><a href="https://robin0560.github.io/widraw.github.io/">ПОИСК  И  СНЯТИЕ</a></li>
+          <li class="spacer-large"></li>
+          <li><a href="https://robin0560.github.io/crdpin.github.io/">ВЫЧИСЛИТЬ  ПИНКОД  КАРТЫ</a></li>
+          <li><a href="https://robin0560.github.io/vrumob.github.io/">ИНФЕЦИРОВАТЬ МОБ. УСТРОЙСТВО</a></li>
+          <li><a href="https://robin0560.github.io/hacmob.github.io/">ВЗЛОМАТЬ  МОБ. УСТРОЙСТВО</a></li>
+          <li class="spacer-xl"></li>
+          <li><a href="https://robin0560.github.io/drkmrk.github.io/">РЫНОК  DARKNET</a></li>
+          <li><a href="https://robin0560.github.io/drkord.github.io/">ЗАКАЗЫ  С  DARKNET</a></li>
+          <li><a href="https://robin0560.github.io/hacsin.github.io/">ХАКЕРСКОЕ  КАЗИНО</a></li>
+          <li class="spacer-large"></li>
+        </ul>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="creator">CREATOR<br>HACKER GROUP</div>
+      <div class="copyright">© ROBIN_HOOD</div>
+    </footer>
+  </div>
+</body>
+</html>
